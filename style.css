@@ -326,7 +326,8 @@ body.hide-sides::after { display: none; }
 .timeline article ul { padding-left: 1.3rem; }
 body > main > h1 { overflow-wrap: anywhere; }
 .contenitore-affiancato .timeline-table { flex: 1; }
-.img-affiancata, .img-affiancata1, .immagine-articolo3, .immagine-articolo4 { min-width: 0; max-width: 100%; }
+.img-affiancata, .img-affiancata1 { min-width: 0; max-width: 100%; }
+.immagine-articolo3, .immagine-articolo4 { min-width: 0; }
 @media (min-width: 1001px) and (max-width: 1520px) {
   body::before, body::after { width: calc((100vw - 1000px) / 2); background-position: center; }
 }
