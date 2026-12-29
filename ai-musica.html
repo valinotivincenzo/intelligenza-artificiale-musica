@@ -8,15 +8,20 @@
   <link rel="preload" href="chitarra.png" as="image">
   <link rel="stylesheet" href="style.css" />
   <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="alternate" hreflang="it" href="ai-musica.html" />
+  <link rel="alternate" hreflang="en" href="en/ai-musica.html" />
 </head>
 <body>
   <header>
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Navigazione principale">
       <ul class="nav-list">
         <li><a href="home.html">Home</a></li>
-        <li><a href="ai-musica.html" class="active">AI & Musica</a></li>
+        <li><a href="ai-musica.html" class="active" aria-current="page">AI & Musica</a></li>
         <li><a href="storia-ai.html">Storia dell'AI</a></li>
         <li><a href="about.html">About</a></li>
+        <li class="lang-switch" aria-label="Lingua">
+          <a lang="it" hreflang="it" href="ai-musica.html" aria-label="Italiano" aria-current="true">IT</a><span aria-hidden="true">/</span><a lang="en" hreflang="en" href="en/ai-musica.html" aria-label="English">EN</a>
+        </li>
       </ul>
     </nav>
   </header>
@@ -38,10 +43,10 @@
 		Alcuni siti web che utilizzano AI per poter produrre musica sono:
 		</p>
         <ul>
-          <li><a href="https://openai.com/index/jukebox/" title="Apri Jukebox" target="_blank"><strong>Jukebox (OpenAI)</strong></a>: produce brani completi con voci cantate.</li>
-          <li><a href="https://suno.com/" title="Apri Suno" target="_blank"><strong>Suno</strong></a>: una delle piùavanzate AI per realizzare musica. Utilizza prompt per creare testi e canzoni completamente arrangiate di qualsiasi genere e in qualsiasi ligua.<br>
+          <li><a href="https://openai.com/index/jukebox/" title="Apri Jukebox" target="_blank" rel="noopener noreferrer"><strong>Jukebox (OpenAI)</strong></a>: produce brani completi con voci cantate.</li>
+          <li><a href="https://suno.com/" title="Apri Suno" target="_blank" rel="noopener noreferrer"><strong>Suno</strong></a>: una delle piùavanzate AI per realizzare musica. Utilizza prompt per creare testi e canzoni completamente arrangiate di qualsiasi genere e in qualsiasi ligua.<br>
 		  Tra i possibili imput da dare in pasto all'algoritmo ci sono parole chiave sul mood del brano, sulla struttura e sul ritmo. </li>
-          <li><a href="https://creativitywith.ai/musenet/" title="Apri MuseNet" target="_blank"><strong>Musenet</strong></a>: fonde stili diversi (es. Mozart + The Beatles).</li>
+          <li><a href="https://creativitywith.ai/musenet/" title="Apri MuseNet" target="_blank" rel="noopener noreferrer"><strong>Musenet</strong></a>: fonde stili diversi (es. Mozart + The Beatles).</li>
         </ul>
       </article>
 
@@ -84,10 +89,10 @@
         <h2>Didattica e Apprendimento</h2>
 		    <img src="Moises.png" alt="Moises screen" Title="app di Moises su tablet" class="immagine-articolo2">
         <p>Piattaforme educative basate su AI analizzano l'intonazione e il timing di chi studia uno strumento, offrendo feedback personalizzato e percorsi su misura.<br>
-		Una delle piattaforme di riferimento per lo studio della musica è <a href="https://moises.ai/it/" target="_blank" title="Apri Moises"><strong>Moises</strong></a>.<br>
+		Una delle piattaforme di riferimento per lo studio della musica è <a href="https://moises.ai/it/" target="_blank" rel="noopener noreferrer" title="Apri Moises"><strong>Moises</strong></a>.<br>
 		Moises combina una sofisticata tecnologia di separazione audio con pratiche funzionalità di istruzione musicale, creando un ecosistema completo per musicisti aspiranti e professionisti.<br>
 		<br>
-		<strong>Funzionalità Principali:</strong>
+		<strong>Funzionalità Principali:</strong></p>
 		<ul>
             <li>Sistema di separazione audio AI multistrato con estrazione di strumenti isolati.</li>
 			<li>Rilevamento degli accordi basato sulla rete neurale con adattamento al livello di abilità.</li>
@@ -95,7 +100,6 @@
 			<li>Sistema di analisi del tempo automatizzato con integrazione intelligente del metronomo.</li>
 			<li>Framework di trascrizione dei testi multilingue con rilevamento automatico.</li>
 		</ul>
-		</p>
       </article>
     </section>
   </main>
@@ -105,4 +109,3 @@
   </footer>
 </body>
 </html>
-

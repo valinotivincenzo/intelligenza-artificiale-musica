@@ -9,15 +9,20 @@
   <link rel="preload" href="chitarra.png" as="image">
   <link rel="stylesheet" href="style.css" />
   <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="alternate" hreflang="it" href="index.html" />
+  <link rel="alternate" hreflang="en" href="en/index.html" />
 </head>
 <body>
   <header>
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Navigazione principale">
       <ul class="nav-list">
-        <li><a href="home.html" class="active">Home</a></li>
+        <li><a href="home.html" class="active" aria-current="page">Home</a></li>
         <li><a href="ai-musica.html">AI & Musica</a></li>
         <li><a href="storia-ai.html">Storia dell'AI</a></li>
         <li><a href="about.html">About</a></li>
+        <li class="lang-switch" aria-label="Lingua">
+          <a lang="it" hreflang="it" href="index.html" aria-label="Italiano" aria-current="true">IT</a><span aria-hidden="true">/</span><a lang="en" hreflang="en" href="en/index.html" aria-label="English">EN</a>
+        </li>
       </ul>
     </nav>
   </header>
